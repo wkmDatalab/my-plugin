@@ -1,5 +1,5 @@
 {
   "name": "hello-world-plugin",
   "description": "A minimal example plugin with one skill - great for learning how Claude Code plugins work.",
-  "version": "0.1.2"
+  "version": "0.1.3"
 }
