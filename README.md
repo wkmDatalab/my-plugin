@@ -1,4 +1,4 @@
-# hello-world-plugin
+# my-first-plugin
 
 A minimal Claude Code plugin — one skill, auto-versioned on every commit.
 Use this as a starting point for building and sharing your own skills.
