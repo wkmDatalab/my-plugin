@@ -18,7 +18,7 @@ After installing, the `hello-world` skill is available. Try it by typing `/hello
   plugin.json          ← plugin name, description, version
 skills/
   hello-world/
-    hello-world.md     ← the skill instructions Claude follows
+    SKILL.md     ← the skill instructions Claude follows
 scripts/
   bump_version.py      ← auto-bumps patch version on commit
 .git-hooks/
